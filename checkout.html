@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadCheckout()" class="center">
+    <div class="card" id="checkout-card">
+        <h2 style="margin-bottom: 5px;">Secure Checkout</h2>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 20px;">Enter your delivery and payment details</p>
+        
+        <input id="name" placeholder="Full Name" class="input">
+        <textarea id="address" placeholder="Delivery Address" class="input" style="height: 80px;"></textarea>
+        
+        <label style="display: block; text-align: left; font-size: 0.7rem; color: var(--accent); margin-top: 10px;">PAYMENT METHOD</label>
+        <select id="method" class="input">
+            <option value="cod">Cash on Delivery</option>
+            <option value="upi">UPI / Digital Wallet</option>
+            <option value="card">Credit / Debit Card</option>
+        </select>
+        
+        <div style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 8px; margin: 15px 0;">
+            <h3 id="checkout-total" style="margin: 0; font-size: 1.1rem;">Total: ₹0</h3>
+        </div>
+
+        <button onclick="placeOrder()" class="btn">Complete Purchase</button>
+        <a href="cart.html" style="display: block; margin-top: 15px; font-size: 0.8rem; color: var(--text-muted);">Back to Cart</a>
+    </div>
+
+    <div class="card" id="success-message" style="display: none;">
+        <h1 style="color: var(--accent); font-size: 3rem;">✔</h1>
+        <h2>Order Confirmed!</h2>
+        <p>Thank you for shopping with HANGER. Your luxury essentials are on their way.</p>
+        <button onclick="window.location.href='index.html'" class="btn" style="margin-top: 20px;">Return to Store</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

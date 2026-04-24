@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadCart()">
+    <nav class="navbar"><a href="index.html" class="logo">HANGER</a></nav>
+    <div class="center" style="flex-direction: column;">
+        <div id="cart-items" style="width: 100%; max-width: 500px;"></div>
+        <div class="card">
+            <h3>Total: ₹<span id="total">0</span></h3>
+            <button onclick="goCheckout()" class="btn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

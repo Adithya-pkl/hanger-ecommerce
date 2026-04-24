@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HANGER | Create Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+    <div class="card">
+        <h2 style="letter-spacing: 3px; text-transform: uppercase;">Signup</h2>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-bottom: 20px;">Create your luxury account</p>
+        
+        <input id="username" placeholder="Full Name" class="input">
+        <input id="userphone" placeholder="Phone Number" class="input">
+        
+        <input id="userlocation" placeholder="City / State" class="input">
+        <input id="userlandmark" placeholder="Landmark (e.g., Near Mall)" class="input">
+        
+        <textarea id="useraddress" placeholder="Full Delivery Address" class="input" style="height: 100px; resize: none;"></textarea>
+        
+        <button onclick="signup()" class="btn">Create Account</button>
+
+        <p style="margin-top: 15px; font-size: 0.8rem;">
+            Already have an account? <a href="login.html" style="color: var(--accent);">Login here</a>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
